@@ -65,7 +65,7 @@ jobs:
 
       - name: Setup Node.js environment
         if: steps.check.outputs.DIFF_DOCUMENTS
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version-file: ".nvmrc"
           cache: yarn
